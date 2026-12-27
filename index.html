@@ -1,13 +1,231 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
+
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vayant2 的个人主页</title>
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>Yuhang Cao's Homepage</title>
+
+  <!-- Support LaTeX mathematical formulas -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+
+  <script defer
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+
+  <!-- Website style -->
+  <style>
+    body {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 25px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      line-height: 1.7;
+      color: #222;
+      background-color: white;
+    }
+
+    h1 {
+      font-size: 40px;
+      color: #17365d;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 26px;
+      color: #17365d;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+
+    a {
+      color: #0645ad;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .paper-title {
+      font-size: 19px;
+      font-weight: bold;
+    }
+
+    .paper {
+      margin-bottom: 30px;
+    }
+
+    .pdf {
+      margin-left: 8px;
+      font-weight: bold;
+    }
+
+    .description {
+      margin-top: 10px;
+      margin-bottom: 10px;
+    }
+
+    summary {
+      color: #0645ad;
+      cursor: pointer;
+      font-weight: bold;
+      width: fit-content;
+    }
+
+    summary:hover {
+      text-decoration: underline;
+    }
+
+    .abstract {
+      background-color: #f5f7fa;
+      border-left: 3px solid #17365d;
+      padding: 10px 20px;
+      margin-top: 12px;
+      font-size: 17px;
+      overflow-x: auto;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        margin: 30px auto;
+        padding: 0 18px;
+        font-size: 16px;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+
 </head>
+
 <body>
-  <h1>你好，这里是Yuhang Cao</h1>
-  <p>a PhD student in mathematics in capital normal university, specializing in extremal combinatorics, with a particular focus on extremal graph theory and extremal set theory.
-My research interests also extend to coding theory, quantum computing, quantum error correction, and information theory.  </p>
+
+  <!-- ============================== -->
+  <!-- Personal Information           -->
+  <!-- ============================== -->
+
+  <h1>Yuhang Cao</h1>
+
+  <p>
+    I am a PhD student in mathematics at
+    <strong>Capital Normal University</strong>,
+    specializing in extremal combinatorics, with a
+    particular focus on extremal graph theory and
+    extremal set theory.
+  </p>
+
+  <p>
+    My research interests also extend to coding theory,
+    quantum computing, quantum error correction,
+    and information theory.
+  </p>
+
+
+  <!-- ============================== -->
+  <!-- Preprints                      -->
+  <!-- ============================== -->
+
+  <h2>Preprints</h2>
+
+  <ol>
+
+    <!-- Paper 1 -->
+
+    <li class="paper">
+
+      <a class="paper-title"
+         href="papers/sharp%20bound%20for%20spread_lemma.pdf"
+         target="_blank"
+         rel="noopener noreferrer">
+        Exponential clocks and sharp containment
+        for spread families
+      </a>
+
+      <a class="pdf"
+         href="papers/sharp%20bound%20for%20spread_lemma.pdf"
+         target="_blank"
+         rel="noopener noreferrer">
+        [PDF]
+      </a>
+
+      <p class="description">
+        We establish a sharp bound for the probability
+        that a random subset contains a member of a
+        spread family. Our approach is based on a coupling
+        with independent exponential clocks, which also
+        yields the optimal constant in Talagrand’s
+        thinning problem.
+      </p>
+
+      <details>
+
+        <summary>Abstract</summary>
+
+        <div class="abstract">
+
+          <p>
+            Let $\mathcal{F}$ be a nonempty family of
+            subsets of a finite set $X$, each of size
+            at most $k$. Suppose that $r\geq 1$ is real
+            and that each $S\subseteq X$ is contained
+            in at most $r^{-|S|}|\mathcal{F}|$ members
+            of $\mathcal{F}$.
+          </p>
+
+          <p>
+            We prove that a $p$-random subset of $X$
+            contains a member of $\mathcal{F}$ with
+            probability at least
+          </p>
+
+          $$\left[1-(1-p)^r\right]^k.$$
+
+          <p>
+            For $0&lt;p&lt;1$, equality holds precisely
+            when $r$ is an integer and $\mathcal{F}$
+            consists of all transversals of $k$
+            disjoint $r$-sets.
+          </p>
+
+          <p>
+            The proof gives a characterization of
+            spread measures by a coupling with independent
+            rate-one exponential clocks. Conditional on
+            the selected set, the clocks on its points
+            are independent exponentials of rate $r$.
+          </p>
+
+          <p>
+            We use this coupling to determine the optimal
+            constant in Talagrand’s thinning problem.
+            We also prove a positive gap away from the
+            extremal family for fixed $r,k,p$ and obtain
+            a sharper bound for large families of
+            prescribed cardinality.
+          </p>
+
+        </div>
+
+      </details>
+
+    </li>
+
+  </ol>
+
 </body>
+
 </html>
